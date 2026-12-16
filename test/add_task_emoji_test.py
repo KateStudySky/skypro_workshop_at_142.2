@@ -7,10 +7,10 @@ from config import BASE_URL
 fake = Faker()
 
 
-@allure.title("Создание задачи")
+@allure.title("Создание задачи с эмоджт")
 @allure.story("CRUD: Create")
 @allure.severity(allure.severity_level.CRITICAL)
-def test_add():
+def test_add_task_emoji():
     title = fake.sentence() + " ☺️"
     body = {"title": title, "completed": False}
 
