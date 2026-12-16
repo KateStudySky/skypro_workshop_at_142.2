@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","239","Получение списка задач","test","2026-12-16","passed","2026-12-16","","get_tasks_test","",""
+"","741","Редактирование задачи","test","2026-12-16","passed","2026-12-16","","edit_task_test","",""
+"","490","Удаление задачи","test","2026-12-16","passed","2026-12-16","","delete_task_test","",""
+"","250","Создание задачи","test","2026-12-16","passed","2026-12-16","","add_task_test","",""
+"","281","Создание задачи со смайлом","test","2026-12-16","passed","2026-12-16","","add_task_smile_test","",""
+"","519","Редактирование задачи","test","2026-12-16","skipped","2026-12-16","","edit_task_none_test","",""
+"","30502","Редактирование новой задачи, длинное название","test","2026-12-16","skipped","2026-12-16","","rodina_completed_test","",""
